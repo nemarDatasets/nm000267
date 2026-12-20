@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shin et al. 2017 (Experiment A) — Open Access Dataset for EEG+NIRS Single-Trial Classification",
-  "description": "A multimodal open-access dataset for hybrid brain-computer interface research, combining simultaneous EEG and near-infrared spectroscopy (NIRS) recordings from 29 healthy participants. This subset (Experiment A) contains left versus right hand kinesthetic motor imagery across six sessions. Baseline analyses showed that combining EEG and NIRS improves single-trial classification over either modality alone. The data also include motion artifacts and physiological recordings.",
-  "methods_description": "EEG was recorded with BrainAmp amplifiers using 30 active electrodes in a 10-5 montage, plus EOG channels, at an original rate later downsampled to 200 Hz. NIRS was recorded with a NIRScout continuous-wave system (760 and 850 nm; 14 sources, 16 detectors, 36 channels). Participants performed cued kinesthetic motor imagery of opening and closing the hands in 10 s trials. Preprocessing included common average reference, 0.5-50 Hz bandpass filtering, and ICA-based EOG rejection. The NIRS data were converted to SNIRF.",
+  "description": "An open-access dataset for hybrid brain-computer interface research combining simultaneous EEG and NIRS recordings from 29 healthy participants. This subset (Experiment A) covers cued left- versus right-hand kinesthetic motor imagery over multiple sessions. It has been validated with baseline signal analysis and classification for each modality and for their combination. It also includes motion artifacts and physiological recordings.",
+  "methods_description": "EEG was recorded with BrainAmp amplifiers and active electrodes (30 EEG channels plus EOG) in a 10-5 montage. It was preprocessed with bandpass filtering, ICA-based EOG rejection and downsampling to 200 Hz. NIRS was recorded with a continuous-wave NIRScout system (760 and 850 nm; 14 sources, 16 detectors) placed on the EEG cap. Each session contained 10 blocks, each with one left-hand and one right-hand motor imagery trial of 10 s after a 2 s visual cue.",
   "license": "GPL-3.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,24 +20,21 @@
       "term": "EEG"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "hybrid brain-computer interface"
-    },
-    {
-      "term": "mental arithmetic"
-    },
-    {
-      "term": "single-trial classification"
+      "term": "NIRS"
     },
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "hybrid BCI"
+    },
+    {
+      "term": "mental arithmetic"
     }
   ],
   "related_identifiers": [
@@ -67,11 +64,14 @@
     {
       "funder_name": "National Research Foundation of Korea",
       "award_number": "NRF2014R1A6A3A03057524",
-      "award_title": "Basic Science Research Program funded by the Ministry of Education"
+      "award_title": "Basic Science Research Program"
     },
     {
       "funder_name": "Ministry of Science, ICT & Future Planning",
       "award_number": "NRF-2015R1C1A1A02037032"
+    },
+    {
+      "funder_name": "Brain Korea 21 PLUS Program"
     },
     {
       "funder_name": "Korea University"
@@ -89,18 +89,20 @@
     "nirs"
   ],
   "sizes": [
-    "8.18 GB (494 files)"
+    "10.68 GB (843 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".json",
     ".mat",
     ".md",
     ".py",
     ".snirf",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "dc6f9bb6c8ca0bfc9f3eacf1812af4d479981f1181b2db8a567b0ff368809aa9"
+  "source_hash": "2d2213161ff928445ba1e1e94e6298fae8c0a5f43133c94537decd44aefc2a38"
 }
